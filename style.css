@@ -1,0 +1,42 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #202124;
+  background: #f6f7f9;
+}
+
+body {
+  margin: 0;
+  padding: 2rem 1rem;
+}
+
+main {
+  box-sizing: border-box;
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 2rem;
+  border-radius: 0.75rem;
+  background: #fff;
+  box-shadow: 0 0.2rem 1rem #15223512;
+  line-height: 1.65;
+}
+
+h1,
+h2 {
+  line-height: 1.25;
+}
+
+a {
+  color: #075bc8;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.updated {
+  color: #5f6368;
+  font-size: 0.9rem;
+}
